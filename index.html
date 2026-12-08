@@ -11,39 +11,44 @@
 </head>
 
 <body>
+    
     <header class="pt-4">
-        <div class="container w-50">
-            <div class="d-flex justify-content-center justify-content-evenly">
-                <p class="fw-bold fs-4"><a href="sorozat.html">Sorozat</a></p>
-                <p class="fw-bold fs-4"><a href="shop.html">Shop</a></p>
-                <p><a href="index.html"><img src="images/logo.webp" alt="Logo" title="Logo" width="200"></a></p>
-                <p class="fw-bold fs-4"><a href="social.html">Social</a></p>
-                <p class="fw-bold fs-4"><a href="rolunk.html">Rólunk</a></p>
 
+    <div class="container w-50 d-none d-lg-block">
+        <div class="d-flex justify-content-center justify-content-evenly">
+            <p class="fw-bold fs-4"><a href="sorozat.html">Sorozat</a></p>
+            <p class="fw-bold fs-4"><a href="shop.html">Shop</a></p>
+            <p><a href="index.html"><img src="images/logo.webp" alt="Logo" title="Logo" width="200"></a></p>
+            <p class="fw-bold fs-4"><a href="social.html">Social</a></p>
+            <p class="fw-bold fs-4"><a href="rolunk.html">Rólunk</a></p>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-dark d-lg-none">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.webp" alt="Logo" title="Logo" width="120">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse text-center" id="menu">
+                <p class="fw-bold fs-4 mb-2 mt-3"><a href="sorozat.html">Sorozat</a></p>
+                <p class="fw-bold fs-4 mb-2"><a href="shop.html">Shop</a></p>
+                <p class="fw-bold fs-4 mb-2"><a href="social.html">Social</a></p>
+                <p class="fw-bold fs-4 mb-2"><a href="rolunk.html">Rólunk</a></p>
             </div>
         </div>
-    </header>
+    </nav>
+</header>
+
     <main>
         <section class="mt-5 pt-5">
             
-            <div class="d-flex mx-auto justify-content-center justify-content-evenly">
-                <div class="card">
-                    <img class="kep" src="" alt="Avatar" style="width:100%">
-                    <div class="container">
-                        <h4><b class="nev"></b></h4>
-                        <p><span class="status"></span><span class="species"></span></p>
-                        <h4>Last known location:</h4>
-                        <p class="location"></p>
-                        <h4>First seen in:</h4>
-                        <p class="firsts"></p>
-                    </div>
-                </div>
-
-
-            </div>
+            <div class="d-flex mx-auto justify-content-center kartyak justify-content-evenly w-75"></div>
         </section>
     </main>
-    <footer class="text-white">
+    <footer class="text-white fixed-bottom">
         <section>
             <div class="container">
                 <p class="text-center fw-bold">&copy;Minden jog fenntartva! <br> Maszlavér Bence & Piroska Bálint</p>
@@ -56,7 +61,6 @@
 
 
     <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/api.js"></script>
     <script src="js/script.js"></script>
 </body>
 
