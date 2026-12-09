@@ -34,9 +34,9 @@ async function init() {
                     <div class="container">
                         <h4 class="pt-3"><b>${data.results[i].name}</b></h4>
                         <p class="fw-bold"><span>${data.results[i].status}</span> - <span>${data.results[i].species}</span></p>
-                        <h4>Last known location:</h4>
+                        <h4>Utolsó ismert helyszín:</h4>
                         <p class="fw-bold">${data.results[i].location.name}</p>
-                        <h4>First seen in:</h4>
+                        <h4>Első epizód:</h4>
                         <p class="fw-bold">${elso}</p>
                     </div>
                 </div>
