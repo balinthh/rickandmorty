@@ -1,0 +1,28 @@
+body{
+    background-image: url(../images/background.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+header a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  padding: 5px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+.card p{
+  color: #696969;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+  padding: 2px 16px;
+}

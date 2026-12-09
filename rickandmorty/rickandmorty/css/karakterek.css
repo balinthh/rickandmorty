@@ -1,0 +1,120 @@
+/* From Uiverse.io by gharsh11032000 */ 
+.card {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  background-color: transparent;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  perspective: 1000px;
+  box-shadow: 0 0 0 5px #ffffff80;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card svg {
+  width: 48px;
+  fill: #333;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 255, 255, 0.2);
+}
+
+.card__content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #303030e7;
+  transform: rotateX(-90deg);
+  transform-origin: bottom;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover .card__content {
+  transform: rotateX(0deg);
+}
+
+.card__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.card:hover svg {
+  scale: 0;
+}
+
+.kartyak {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+}
+
+
+
+@media screen and (max-width: 1024px) {
+    .kartyak {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        height: 180px;
+    }
+
+    .card__title {
+        font-size: 20px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .kartyak {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .card {
+        width: 100%;
+        height: 150px;
+    }
+
+    .card svg {
+        width: 36px;
+    }
+
+    .card__content {
+        padding: 12px;
+    }
+
+    .card__title {
+        font-size: 16px;
+    }
+}
+
+
+@media screen and (max-width: 380px) {
+    .kartyak {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .card {
+        height: 180px;
+    }
+
+    .card__title {
+        font-size: 18px;
+    }
+}
+
