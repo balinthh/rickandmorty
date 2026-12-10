@@ -52,11 +52,47 @@
                     <div class="mb-3">
                         <input type="text" class="form-control rounded-end-0 kereses" placeholder="Keresés">
                     </div>
-                    <button type="button" class="btn btn-light rounded-start-0 h-50 keres"><i class="bi bi-search"></i></button>
-                    <button type="button" class="btn btn-light mx-3 h-50 sorsolas"><i class="bi bi-shuffle"></i></button>
+                    <button type="button" class="btn btn-light rounded-start-0 h-50 keres"><i
+                            class="bi bi-search"></i></button>
+                    <button type="button" class="btn btn-light mx-3 h-50 sorsolas"><i
+                            class="bi bi-shuffle"></i></button>
                     <button type="button" class="btn btn-light h-50 letrehozas"><i class="bi bi-plus"></i></button>
                 </div>
             </div>
+
+            <div class="modal fade" id="sorsolasModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Kisorsolt karakter</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body text-center">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="letrehozModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Add hozzá saját karaktered "</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <input type="text" class="form-control mb-3 ujnev" placeholder="Név">
+                            <input type="text" class="form-control mb-3 ujkep" placeholder="Kép URL">
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégse</button>
+                            <button type="button" class="btn btn-primary mentes">Mentés</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </section>
 
         <section class="mt-5 pt-5">

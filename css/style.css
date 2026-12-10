@@ -1,5 +1,9 @@
 body{
-    background-color: #000;
+    background-image: url(../images/background.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 header a{
     text-decoration: none;
