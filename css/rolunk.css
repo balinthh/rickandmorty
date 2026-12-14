@@ -1,0 +1,23 @@
+/* rólunk oldal */
+.doboz {
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.doboz h2 {
+    color: #97ce4c;
+}
+
+.kep-fo {
+    max-width: 100%;
+}
+
+.kep-kartya img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.kep-kartya h5 {
+    color: #212529;
+}

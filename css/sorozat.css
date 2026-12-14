@@ -1,0 +1,25 @@
+/* sorozat oldal */
+.doboz {
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.doboz h2 {
+    color: #97ce4c;
+}
+
+.kep-fo {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(151, 206, 76, 0.4);
+}
+
+.kep-kartya img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.kep-kartya h5 {
+    color: #212529;
+}

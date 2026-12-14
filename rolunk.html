@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rolunk.css">
+    <title>Rick and Morty</title>
+</head>
+
+<body>
+
+<header class="pt-4">
+
+    <div class="container w-50 d-none d-lg-block">
+        <div class="d-flex justify-content-center justify-content-evenly">
+            <p class="fw-bold fs-4"><a href="sorozat.html">Sorozat</a></p>
+            <p class="fw-bold fs-4"><a href="shop.html">Shop</a></p>
+            <p><a href="index.html"><img src="images/logo.webp" alt="Logo" title="Logo" width="200"></a></p>
+            <p class="fw-bold fs-4"><a href="karakterek.html">Karakterek</a></p>
+            <p class="fw-bold fs-4"><a href="rolunk.html">Rólunk</a></p>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-dark d-lg-none">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.webp" alt="Logo" title="Logo" width="120">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse text-center" id="menu">
+                <p class="fw-bold fs-4 mb-2 mt-3"><a href="sorozat.html">Sorozat</a></p>
+                <p class="fw-bold fs-4 mb-2"><a href="shop.html">Shop</a></p>
+                <p class="fw-bold fs-4 mb-2"><a href="karakterek.html">Karakterek</a></p>
+                <p class="fw-bold fs-4 mb-2"><a href="rolunk.html">Rólunk</a></p>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main>
+        <section class="mt-5">
+            <div class="container">
+                        <div class="doboz p-4">
+                            <h2 class="fw-bold text-center">A projektről</h2>
+                            <p>Ez az oldal egy Rick and Morty rajongói projekt. Célunk, hogy egy helyen mutassuk be a sorozatot és a benne szereplő karaktereket, egy kis shoppal kiegészítve a rajongók kedvéért.</p>
+                            <p class="mb-0">A karakterek adatait a nyilvános Rick and Morty API szolgáltatja.</p>
+                        </div>
+                    </div>
+        </section>
+
+        <section class="mt-5">
+            <div class="container">
+                <h2 class="text-white text-center fw-bold mb-4">A készítők</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="doboz h-100 p-4 text-center">
+                            <h4 class="fw-bold">Maszlavér Bence</h4>
+                            <p class="mb-0">Fejlesztő</p>
+                            <img class="w-50 py-3" src="images/beni.jpg" alt="" srcset="">
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="doboz h-100 p-4 text-center">
+                            <h4 class="fw-bold">Piroska Bálint</h4>
+                            <p class="mb-0">Fejlesztő</p>
+                            <img class="w-50 py-3" src="images/balint.jpg" alt="" srcset="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-5">
+            <div class="container">
+                <h2 class="text-white text-center fw-bold mb-4">Mit találsz az oldalon?</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 kep-kartya">
+                            <img class="w-100" src="images/images.png" alt="Zöld portál">
+                            <div class="container pb-3">
+                                <h5 class="pt-3 fw-bold">Sorozat</h5>
+                                <p class="mb-0">Rövid bemutató a sorozatról és annak világáról.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 kep-kartya">
+                            <img class="w-100" src="images/3fdd3d4e-3bf7-11f0-8dd2-0affeb02d451.avif" alt="Csillagos égbolt">
+                            <div class="container pb-3">
+                                <h5 class="pt-3 fw-bold">Karakterek</h5>
+                                <p class="mb-0">Az univerzum szereplői egy helyen, kereshető listában.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 kep-kartya">
+                            <img class="w-100" src="images/buy.jpg" alt="Távoli bolygók">
+                            <div class="container pb-3">
+                                <h5 class="pt-3 fw-bold">Shop</h5>
+                                <p class="mb-0">Rick and Morty termékek rajongóknak.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<footer class="text-white mt-5 pt-5">
+        <section>
+            <div class="container">
+                <p class="text-center fw-bold">&copy;Minden jog fenntartva! <br> Maszlavér Bence & Piroska Bálint</p>
+            </div>
+        </section>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
