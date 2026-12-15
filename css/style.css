@@ -27,3 +27,36 @@ header a{
 .container {
   padding: 2px 16px;
 }
+
+@media screen and (max-width: 768px) {
+    .kartyak {
+        width: 100% !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center !important;
+        align-items: center;
+    }
+
+    .kartyak .card {
+        width: 90%;
+        max-width: 350px;
+        margin-bottom: 20px;
+    }
+
+    .kartyak .card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .kartyak .container {
+        padding: 15px;
+    }
+
+    .kartyak h4 {
+        font-size: 18px;
+    }
+
+    .kartyak p {
+        font-size: 14px;
+    }
+}
